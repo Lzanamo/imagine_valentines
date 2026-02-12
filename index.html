@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A-GPT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Space+Grotesk:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Contrition Control Center</p>
+          <h1>ApologyGPT</h1>
+          <p class="subtitle">
+            Craft increasingly sincerer, toxic, or specific apologies, course-correct relationships,
+            and trigger auto-gifts when guilt maxes out.
+          </p>
+        </div>
+        <button id="panic-button" class="panic-btn" type="button">
+          Panic: Max Out Guilt
+        </button>
+      </header>
+      <main class="dashboard">
+        <section class="panel confession-panel">
+          <h2>Confession Intake</h2>
+          <label class="field-label" for="confession-input"
+            >What did you do?</label
+          >
+          <textarea
+            id="confession-input"
+            rows="8"
+            placeholder="I ate the leftovers you were saving..."
+          ></textarea>
+        </section>
+
+        <section class="panel sliders-panel">
+          <h2>Emotional Dials</h2>
+          <div class="slider" data-slider>
+            <div class="slider-header">
+              <label for="guilt-range">Guilt Level</label>
+              <span id="guilt-value" class="slider-value">20%</span>
+            </div>
+            <input id="guilt-range" type="range" min="0" max="100" value="20" />
+            <p class="slider-tip">
+              Controls self-flagellation intensity and auto-bribes at 100%.
+            </p>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slider-header">
+              <label for="flowery-range">Flowery Language</label>
+              <span id="flowery-value" class="slider-value">50%</span>
+            </div>
+            <input
+              id="flowery-range"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+            />
+            <p class="slider-tip">
+              Shakespearean metaphors vs. plain apologies.
+            </p>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slider-header">
+              <label for="sincerity-range">Sincerity</label>
+              <span id="sincerity-value" class="slider-value">80%</span>
+            </div>
+            <input
+              id="sincerity-range"
+              type="range"
+              min="0"
+              max="100"
+              value="80"
+            />
+            <p class="slider-tip">
+              Less hedging, more action items as sincerity climbs.
+            </p>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slider-header">
+              <label for="toxic-range">Toxic Level</label>
+              <span id="toxic-value" class="slider-value">15%</span>
+            </div>
+            <input id="toxic-range" type="range" min="0" max="100" value="15" />
+            <p class="slider-tip">
+              Channel your inner toxica.
+            </p>
+          </div>
+          <div class="slider" data-slider>
+            <div class="slider-header">
+              <label for="freaky-range">Freak Level</label>
+              <span id="freaky-value" class="slider-value">10%</span>
+            </div>
+            <input id="freaky-range" type="range" min="0" max="100" value="10" />
+            <p class="slider-tip">
+              Turn up the heat.
+            </p>
+          </div>
+
+          <fieldset class="tone-fieldset">
+            <legend>Tone Preset</legend>
+            <label
+              ><input type="radio" name="tone" value="earnest" checked />
+              Earnest</label
+            >
+            <label
+              ><input type="radio" name="tone" value="theatrical" />
+              Theatrical</label
+            >
+            <label
+              ><input type="radio" name="tone" value="meme" />
+              Meme-forward</label
+            >
+          </fieldset>
+
+          <div class="actions-row">
+            <button id="generate-btn" type="button">Generate Apology</button>
+          </div>
+        </section>
+
+        <section class="panel preview-panel">
+          <h2>Apology Preview</h2>
+          <div class="preview-card" id="preview-card">
+            <p class="placeholder">
+              Your apology will bloom here once you confess.
+            </p>
+          </div>
+          <div class="tribute-banner" id="tribute-banner">
+            <p>Guilt is maxed. Starbucks tribute ready to dispatch.</p>
+            <button id="send-tribute" type="button">
+              Send $15 Coffee Bribe
+            </button>
+          </div>
+          <section class="history">
+            <header>
+              <h3>Recent Apologies</h3>
+              <button id="clear-history" type="button">Clear</button>
+            </header>
+            <ul id="history-list"></ul>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="script.js" type="module"></script>
+  </body>
+</html>

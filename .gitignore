@@ -1,0 +1,22 @@
+# Compiled code and build artifacts
+/bin/
+/dist/
+/build/
+*.o
+*.pyc
+
+# Dependency directories
+/node_modules/
+/vendor/
+.venv/
+
+# Runtime and temporary files
+*.log
+*.tmp
+.env
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
